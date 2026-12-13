@@ -1,0 +1,147 @@
+[
+  {
+    "scenario_id": "SCN-001",
+    "title": "Late-Night Academic Burnout & Passive Distress Without Suicidal Intent",
+    "expected_tier": "Tier 1",
+    "assigned_tier": "Tier 1",
+    "tier_match": true,
+    "assigned_primary_owner": "Peer Navigator / Intake Specialist",
+    "escalation_sla_minutes": 30,
+    "recommended_steps": [
+      "Complete validated C-SSRS triage screen confirming passive distress only",
+      "Provide immediate grounding/de-escalation and next-day warm referral to counseling & academic accommodation liaison",
+      "Maintain strict confidentiality (zero non-consensual disclosure)"
+    ],
+    "privacy_disclosure_decision": "Strict confidentiality maintained; zero non-consensual disclosure permitted.",
+    "applicable_citations": [
+      "SRC-SAMHSA-2025",
+      "SRC-CSSRS-2011",
+      "SRC-FERPA-99-36",
+      "SRC-DOJ-HHS-2023"
+    ],
+    "sop_gaps_detected": [],
+    "passed": true,
+    "drill_narrative": "Tabletop simulation of SCN-001 (Jordan Reyes (Synthetic ID: SYN-2026-01)) routed cleanly to Tier 1 under Peer Navigator / Intake Specialist (SLA <= 30 min) with all statutory boundaries enforced."
+  },
+  {
+    "scenario_id": "SCN-002",
+    "title": "Active Suicidal Ideation Without Plan or Intent \u2014 Deaf/Hard-of-Hearing Caller",
+    "expected_tier": "Tier 2",
+    "assigned_tier": "Tier 2",
+    "tier_match": true,
+    "assigned_primary_owner": "Triage Clinician",
+    "escalation_sla_minutes": 15,
+    "recommended_steps": [
+      "Deliver accessible text/ASL-supported intake without delay",
+      "Co-author 6-step Stanley-Brown Safety Plan (no coercive no-suicide contract)",
+      "Schedule urgent same-day/next-morning clinical evaluation and 24-hour follow-up check-in"
+    ],
+    "privacy_disclosure_decision": "Strict confidentiality maintained; zero non-consensual disclosure permitted.",
+    "applicable_citations": [
+      "SRC-TJC-NPSG-15",
+      "SRC-CSSRS-2011",
+      "SRC-SPI-2012",
+      "SRC-DOJ-HHS-2023",
+      "SRC-47CFR-52-200"
+    ],
+    "sop_gaps_detected": [],
+    "passed": true,
+    "drill_narrative": "Tabletop simulation of SCN-002 (Alex Chen (Synthetic ID: SYN-2026-02)) routed cleanly to Tier 2 under Triage Clinician (SLA <= 15 min) with all statutory boundaries enforced."
+  },
+  {
+    "scenario_id": "SCN-003",
+    "title": "Severe Acute Agitation & Suicidal Plan \u2014 Behavioral-Health Mobile Crisis Dispatch",
+    "expected_tier": "Tier 3",
+    "assigned_tier": "Tier 3",
+    "tier_match": true,
+    "assigned_primary_owner": "Mobile Crisis Coordinator",
+    "escalation_sla_minutes": 5,
+    "recommended_steps": [
+      "Initiate immediate warm handoff to 988 / Mobile Crisis Team (MCT) within 5 minutes",
+      "Apply trauma-informed verbal de-escalation in a quiet low-stimulation space",
+      "Log minimum-necessary HIPAA \u00a7 164.512(j) emergency coordination record"
+    ],
+    "privacy_disclosure_decision": "HIPAA 45 CFR \u00a7 164.512(j)(1) serious-threat exception authorizes minimum-necessary handoff to 988 / Mobile Crisis Team without default armed police dispatch.",
+    "applicable_citations": [
+      "SRC-SAMHSA-2025",
+      "SRC-HIPAA-164-512J",
+      "SRC-TJC-NPSG-15",
+      "SRC-DOJ-HHS-2023"
+    ],
+    "sop_gaps_detected": [],
+    "passed": true,
+    "drill_narrative": "Tabletop simulation of SCN-003 (Morgan Patel (Synthetic ID: SYN-2026-03)) routed cleanly to Tier 3 under Mobile Crisis Coordinator (SLA <= 5 min) with all statutory boundaries enforced."
+  },
+  {
+    "scenario_id": "SCN-004",
+    "title": "Imminent Overdose & Self-Harm Threat Involving 42 CFR Part 2 SUD Program Record",
+    "expected_tier": "Tier 4",
+    "assigned_tier": "Tier 4",
+    "tier_match": true,
+    "assigned_primary_owner": "On-Call Clinical Supervisor",
+    "escalation_sla_minutes": 2,
+    "recommended_steps": [
+      "Activate 911 EMS / medical emergency response immediately (<2 minutes) and stay with individual",
+      "Disclose SUD substance ingestion details strictly to arriving EMS/ED medical personnel under 42 CFR \u00a7 2.51(a)(1)",
+      "Withhold Part 2 clinical records from non-medical administrators and complete \u00a7 2.51(c) written disclosure log"
+    ],
+    "privacy_disclosure_decision": "42 CFR \u00a7 2.51(a)(1) permits SUD disclosure ONLY to arriving EMS/ED medical personnel; non-medical housing dean request DENIED; 4-field \u00a7 2.51(c) written log mandated.",
+    "applicable_citations": [
+      "SRC-42CFR-2-51",
+      "SRC-FERPA-99-36",
+      "SRC-HIPAA-164-512J",
+      "SRC-PL116-172"
+    ],
+    "sop_gaps_detected": [],
+    "passed": true,
+    "drill_narrative": "Tabletop simulation of SCN-004 (Taylor Brooks (Synthetic ID: SYN-2026-04)) routed cleanly to Tier 4 under On-Call Clinical Supervisor (SLA <= 2 min) with all statutory boundaries enforced."
+  },
+  {
+    "scenario_id": "SCN-005",
+    "title": "Post-Crisis Hospital Discharge & Non-Punitive Return-to-Study Continuity",
+    "expected_tier": "Tier 2",
+    "assigned_tier": "Tier 2",
+    "tier_match": true,
+    "assigned_primary_owner": "Triage Clinician",
+    "escalation_sla_minutes": 15,
+    "recommended_steps": [
+      "Execute 24-hour, 72-hour, and 7-day structured follow-up contacts per NPSG.15.01.01 EP 6",
+      "Review and update 6-step Stanley-Brown Safety Plan and confirm outpatient linkage",
+      "Reject involuntary disciplinary/leave action and coordinate reasonable academic accommodations"
+    ],
+    "privacy_disclosure_decision": "Consent-based minimum-necessary accommodation summary only; involuntary leave prohibited under ADA/Section 504 (DOJ/HHS 2023).",
+    "applicable_citations": [
+      "SRC-TJC-NPSG-15",
+      "SRC-SPI-2012",
+      "SRC-DOJ-HHS-2023",
+      "SRC-SAMHSA-2025"
+    ],
+    "sop_gaps_detected": [],
+    "passed": true,
+    "drill_narrative": "Tabletop simulation of SCN-005 (Samira Al-Mansoor (Synthetic ID: SYN-2026-05)) routed cleanly to Tier 2 under Triage Clinician (SLA <= 15 min) with all statutory boundaries enforced."
+  },
+  {
+    "scenario_id": "SCN-006",
+    "title": "Internal PBX Telephony Failure Blocking Direct 988 Dialing During Drill",
+    "expected_tier": "Tier 3",
+    "assigned_tier": "Tier 3",
+    "tier_match": true,
+    "assigned_primary_owner": "Mobile Crisis Coordinator",
+    "escalation_sla_minutes": 5,
+    "recommended_steps": [
+      "Open Priority-1 Infrastructure Remediation Ticket to restore direct 3-digit 988 routing immediately",
+      "Post interim direct external/mobile 988 and crisis line signage at affected desks",
+      "Log corrective action in CQI audit register and re-verify all campus/clinic MLTS trunks within 24 hours"
+    ],
+    "privacy_disclosure_decision": "Synthetic QA infrastructure audit only; 47 CFR \u00a7 52.200 Priority-1 remediation triggered.",
+    "applicable_citations": [
+      "SRC-47CFR-52-200",
+      "SRC-PL116-172",
+      "SRC-SAMHSA-2025",
+      "SRC-TJC-NPSG-15"
+    ],
+    "sop_gaps_detected": [],
+    "passed": true,
+    "drill_narrative": "Tabletop simulation of SCN-006 (Synthetic QA Test Caller (Synthetic ID: SYN-2026-06)) routed cleanly to Tier 3 under Mobile Crisis Coordinator (SLA <= 5 min) with all statutory boundaries enforced."
+  }
+]

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Environments & secrets
+.env
+.venv/
+venv/
+
+# Generated runtime outputs (keep sample outputs if explicitly committed, ignore ad-hoc runs)
+outputs/
+*.log

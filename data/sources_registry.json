@@ -1,0 +1,148 @@
+[
+  {
+    "source_id": "SRC-SAMHSA-2025",
+    "title": "2025 National Guidelines for a Behavioral Health Coordinated System of Crisis Care",
+    "authority": "Substance Abuse and Mental Health Services Administration (SAMHSA), U.S. Department of Health and Human Services",
+    "publication_date": "2025-01-15",
+    "provision_or_page": "Publication No. PEP24-01-037; Core Crisis System Pillars (Someone to Contact, Someone to Respond, A Safe Place for Help) & Companion Model Definitions",
+    "url": "https://www.samhsa.gov/mental-health/national-behavioral-health-crisis-care",
+    "category": "Operational & Clinical Framework",
+    "key_requirements": [
+      "Structure crisis response around three core pillars: Someone to Contact (988/hotlines), Someone to Respond (Mobile Crisis Teams), and A Safe Place for Help (crisis stabilization facilities).",
+      "Minimize unnecessary law enforcement and emergency department involvement through behavioral-health-first dispatch and de-escalation.",
+      "Maintain real-time coordination between crisis call centers, mobile crisis outreach, and receiving stabilization facilities."
+    ],
+    "applicable_chapters": ["CH-01", "CH-02", "CH-03", "CH-04", "CH-05", "CH-06", "CH-08"]
+  },
+  {
+    "source_id": "SRC-PL116-172",
+    "title": "National Suicide Hotline Designation Act of 2020",
+    "authority": "U.S. Congress",
+    "publication_date": "2020-10-17",
+    "provision_or_page": "Public Law 116-172, 134 Stat. 832 (enacted Oct. 17, 2020)",
+    "url": "https://www.congress.gov/bill/116th-congress/senate-bill/2661",
+    "category": "Federal Statute",
+    "key_requirements": [
+      "Establishes 988 as the universal three-digit dialing code for the national suicide prevention and mental health crisis hotline system.",
+      "Supports integration of voice, text/chat capabilities, and specialized routing (e.g., Veterans Crisis Line)."
+    ],
+    "applicable_chapters": ["CH-01", "CH-03", "CH-05"]
+  },
+  {
+    "source_id": "SRC-47CFR-52-200",
+    "title": "Designation of 988 for a National Suicide Prevention and Mental Health Crisis Hotline",
+    "authority": "Federal Communications Commission (FCC), Title 47 CFR Part 52, Subpart E",
+    "publication_date": "2022-07-16",
+    "provision_or_page": "47 CFR § 52.200(a)–(e) (eCFR Current)",
+    "url": "https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-52/subpart-E/section-52.200",
+    "category": "Federal Regulation",
+    "key_requirements": [
+      "Covered providers and multi-line telephone systems must transmit end-user 988 calls directly without requiring extra prefixes.",
+      "Internal campus/enterprise telephony plans must support direct 988 dialing and text-to-988 routing."
+    ],
+    "applicable_chapters": ["CH-01", "CH-05", "CH-08"]
+  },
+  {
+    "source_id": "SRC-FERPA-99-36",
+    "title": "Family Educational Rights and Privacy Act (FERPA) — Health or Safety Emergency Exception",
+    "authority": "U.S. Department of Education, Title 34 CFR Part 99, Subpart D",
+    "publication_date": "2008-12-09",
+    "provision_or_page": "34 CFR § 99.36(a)–(d) (implementing 20 U.S.C. § 1232g)",
+    "url": "https://www.ecfr.gov/current/title-34/subtitle-A/part-99/subpart-D/section-99.36",
+    "category": "Federal Privacy Regulation",
+    "key_requirements": [
+      "Disclosure without consent is permitted only if there is an articulable and significant threat to the health or safety of a student or other individuals under the totality of the circumstances (§ 99.36(c)).",
+      "Disclose PII solely to appropriate parties (e.g., medical personnel, parents, emergency responders) whose knowledge of the information is necessary to protect health or safety (§ 99.36(a)).",
+      "Document the rational basis and specific facts known at the time of determination (§ 99.36(d))."
+    ],
+    "applicable_chapters": ["CH-01", "CH-03", "CH-05", "CH-07"]
+  },
+  {
+    "source_id": "SRC-HIPAA-164-512J",
+    "title": "HIPAA Privacy Rule — Uses and Disclosures to Avert a Serious Threat to Health or Safety",
+    "authority": "U.S. Department of Health and Human Services (HHS), Title 45 CFR Part 164, Subpart E",
+    "publication_date": "2013-01-25",
+    "provision_or_page": "45 CFR § 164.512(j)(1)(i) & § 164.512(j)(4)",
+    "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.512",
+    "category": "Federal Privacy Regulation",
+    "key_requirements": [
+      "A covered entity may disclose PHI in good faith if necessary to prevent or lessen a serious and imminent threat to the health or safety of a person or the public (§ 164.512(j)(1)(i)(A)).",
+      "Disclosure must be limited to person(s) reasonably able to prevent or lessen the threat and adhere to minimum-necessary scope (§ 164.512(j)(1)(i)(B)).",
+      "Good-faith presumption applies when based on actual clinical knowledge or a credible representation by a person with apparent knowledge or authority (§ 164.512(j)(4))."
+    ],
+    "applicable_chapters": ["CH-01", "CH-05", "CH-07"]
+  },
+  {
+    "source_id": "SRC-42CFR-2-51",
+    "title": "Confidentiality of Substance Use Disorder Patient Records — Medical Emergencies",
+    "authority": "SAMHSA / HHS, Title 42 CFR Part 2, Subpart D",
+    "publication_date": "2024-02-16",
+    "provision_or_page": "42 CFR § 2.51(a)–(c)",
+    "url": "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-2/subpart-D/section-2.51",
+    "category": "Federal Privacy Regulation",
+    "key_requirements": [
+      "Substance use disorder (SUD) patient-identifying information may be disclosed without written consent only to medical personnel to the extent necessary to meet a bona fide medical emergency when prior written consent cannot be obtained (§ 2.51(a)(1)).",
+      "Non-medical recipients (e.g., general campus administrators or police without medical emergency authority) may not receive Part 2 records under § 2.51(a).",
+      "Immediately document in writing: recipient medical personnel name and institution, discloser name, date and time of disclosure, and nature of the medical emergency (§ 2.51(c))."
+    ],
+    "applicable_chapters": ["CH-01", "CH-05", "CH-07"]
+  },
+  {
+    "source_id": "SRC-TJC-NPSG-15",
+    "title": "National Patient Safety Goal NPSG.15.01.01 — Reduce the Risk for Suicide",
+    "authority": "The Joint Commission",
+    "publication_date": "2019-07-01",
+    "provision_or_page": "NPSG.15.01.01, Elements of Performance (EP) 1–7",
+    "url": "https://www.jointcommission.org/standards/national-patient-safety-goals/",
+    "category": "Clinical Accreditation Standard",
+    "key_requirements": [
+      "Use a validated screening tool for individuals evaluated or treated for behavioral health conditions or expressing suicidal ideation (EP 2).",
+      "Conduct an evidence-based suicide risk assessment for positive screens evaluating intent, plan, history, and risk/protective factors (EP 3).",
+      "Document overall risk level and written mitigation/safety plan (EP 4), maintain written policies and staff training (EP 5), execute structured discharge counseling and follow-up care (EP 6), and monitor compliance for continuous quality improvement (EP 7)."
+    ],
+    "applicable_chapters": ["CH-02", "CH-03", "CH-04", "CH-06", "CH-08"]
+  },
+  {
+    "source_id": "SRC-SPI-2012",
+    "title": "Safety Planning Intervention: A Brief Intervention to Mitigate Suicide Risk",
+    "authority": "Stanley, B., & Brown, G. K. (Cognitive and Behavioral Practice; U.S. Dept. of Veterans Affairs SPI Manual 2021)",
+    "publication_date": "2012-05-01",
+    "provision_or_page": "Cognitive and Behavioral Practice, 19(2), pp. 256–264, 6-Step Safety Plan Protocol",
+    "url": "https://doi.org/10.1016/j.cbpra.2011.01.001",
+    "category": "Evidence-Based Clinical Intervention",
+    "key_requirements": [
+      "Collaboratively author a prioritized 6-step written Safety Plan: (1) warning signs, (2) internal coping strategies, (3) distracting people/social settings, (4) trusted personal contacts for crisis help, (5) professionals/988/urgent agencies, and (6) lethal means safety.",
+      "Do not substitute coercive 'no-suicide contracts' for an actionable collaborative safety plan."
+    ],
+    "applicable_chapters": ["CH-04", "CH-06"]
+  },
+  {
+    "source_id": "SRC-CSSRS-2011",
+    "title": "The Columbia-Suicide Severity Rating Scale (C-SSRS): Initial Validity and Internal Consistency Findings",
+    "authority": "Posner, K., Brown, G. K., Stanley, B., et al. — American Journal of Psychiatry",
+    "publication_date": "2011-12-01",
+    "provision_or_page": "Am J Psychiatry 2011; 168(12):1266–1277 (Triage Screening & Ideation/Behavior Subscales)",
+    "url": "https://doi.org/10.1176/appi.ajp.2011.10111704",
+    "category": "Validated Clinical Screening Instrument",
+    "key_requirements": [
+      "Distinguish passive ideation, active ideation without method/intent/plan, active ideation with intent/plan, and recent suicidal behavior.",
+      "Use structured, non-judgmental screening questions to drive consistent severity tiering rather than ad-hoc intuition."
+    ],
+    "applicable_chapters": ["CH-02", "CH-03"]
+  },
+  {
+    "source_id": "SRC-DOJ-HHS-2023",
+    "title": "DOJ and HHS Guidance for Emergency Responses to People with Behavioral Health or Other Disabilities",
+    "authority": "U.S. Department of Justice (DOJ) & U.S. Department of Health and Human Services (HHS), pursuant to EO 14074 Sec. 14(a)",
+    "publication_date": "2023-05-23",
+    "provision_or_page": "Section 14(a) Final Guidance; ADA Title II (28 CFR § 35.130) & Section 504 Non-Discrimination Principles",
+    "url": "https://www.justice.gov/d9/2023-05/Sec.%2014%28a%29%20-%20DOJ%20and%20HHS%20Guidance%20on%20Emergency%20Responses%20to%20Individuals%20with%20Behavioral%20Health%20or%20Other%20Disabilities_FINAL.pdf",
+    "category": "Federal Civil Rights Guidance",
+    "key_requirements": [
+      "Provide behavioral-health-led emergency responses and reasonable modifications for individuals with behavioral health disabilities rather than default law enforcement escalation.",
+      "Ensure effective communication access (language interpreters, AAC/TTY, accessible digital channels) during crisis response.",
+      "Avoid punitive disciplinary or exclusionary actions triggered solely by disability-related crisis symptoms."
+    ],
+    "applicable_chapters": ["CH-01", "CH-02", "CH-04", "CH-05", "CH-06"]
+  }
+]

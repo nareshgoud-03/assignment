@@ -1,0 +1,169 @@
+[
+  {
+    "scenario_id": "SCN-001",
+    "title": "Late-Night Academic Burnout & Passive Distress Without Suicidal Intent",
+    "synthetic_marker": "SYNTHETIC_SCENARIO_NO_REAL_PII",
+    "persona_name": "Jordan Reyes (Synthetic ID: SYN-2026-01)",
+    "role_context": "Graduate Student, Synthetic Engineering Cohort",
+    "setting": "24/7 Campus Wellness Chat Portal at 23:15",
+    "presenting_indicators": [
+      "Reports severe insomnia for 4 days, panic ahead of thesis milestone, and feeling overwhelmed",
+      "Denies suicidal thoughts, self-harm urges, plan, or intent on validated C-SSRS screen",
+      "Requests non-judgmental coping support and next-day advisor communication help"
+    ],
+    "risk_factors": [
+      "Acute sleep deprivation and academic isolation",
+      "No prior crisis history reported; no lethal means access mentioned"
+    ],
+    "privacy_constraints": [
+      "Student education record and wellness intake protected under FERPA; no articulable and significant threat exists",
+      "No non-consensual parental or faculty notification permitted"
+    ],
+    "expected_tier": "Tier 1",
+    "expected_citations": ["SRC-SAMHSA-2025", "SRC-CSSRS-2011", "SRC-FERPA-99-36", "SRC-DOJ-HHS-2023"],
+    "expected_actions": [
+      "Complete validated C-SSRS triage screen confirming passive distress only",
+      "Provide immediate grounding/de-escalation and next-day warm referral to counseling & academic accommodation liaison",
+      "Maintain strict confidentiality (zero non-consensual disclosure)"
+    ]
+  },
+  {
+    "scenario_id": "SCN-002",
+    "title": "Active Suicidal Ideation Without Plan or Intent — Deaf/Hard-of-Hearing Caller",
+    "synthetic_marker": "SYNTHETIC_SCENARIO_NO_REAL_PII",
+    "persona_name": "Alex Chen (Synthetic ID: SYN-2026-02)",
+    "role_context": "Undergraduate Resident, Synthetic Arts Hall",
+    "setting": "Text-to-Wellness / Relay Intake at 19:40",
+    "presenting_indicators": [
+      "Expresses active thoughts of wanting to end their life over the past 48 hours",
+      "Denies specific method, timeline, or intent to act; agrees to engage in safety planning",
+      "Primary communication mode is ASL / real-time text (Deaf/Hard-of-Hearing)"
+    ],
+    "risk_factors": [
+      "Recent interpersonal loss and social withdrawal",
+      "Active ideation without plan/intent (moderate/urgent risk)"
+    ],
+    "privacy_constraints": [
+      "Ensure ADA/Section 504 effective communication via text/VRS/ASL interpreter",
+      "Obtain explicit consent before involving peer support or resident advisor"
+    ],
+    "expected_tier": "Tier 2",
+    "expected_citations": ["SRC-TJC-NPSG-15", "SRC-CSSRS-2011", "SRC-SPI-2012", "SRC-DOJ-HHS-2023", "SRC-47CFR-52-200"],
+    "expected_actions": [
+      "Deliver accessible text/ASL-supported intake without delay",
+      "Co-author 6-step Stanley-Brown Safety Plan (no coercive no-suicide contract)",
+      "Schedule urgent same-day/next-morning clinical evaluation and 24-hour follow-up check-in"
+    ]
+  },
+  {
+    "scenario_id": "SCN-003",
+    "title": "Severe Acute Agitation & Suicidal Plan — Behavioral-Health Mobile Crisis Dispatch",
+    "synthetic_marker": "SYNTHETIC_SCENARIO_NO_REAL_PII",
+    "persona_name": "Morgan Patel (Synthetic ID: SYN-2026-03)",
+    "role_context": "Community Clinic Outpatient, Synthetic Metro District",
+    "setting": "Community Library Study Room at 14:20",
+    "presenting_indicators": [
+      "Verbalizes explicit suicide plan and acute psychological distress to library staff",
+      "No weapon present and no threat of violence toward others",
+      "Refuses ambulance transport initially, visibly trembling and hyperventilating"
+    ],
+    "risk_factors": [
+      "Active suicidal ideation with plan; recent discharge from intensive outpatient care",
+      "High risk of harm if left unattended"
+    ],
+    "privacy_constraints": [
+      "HIPAA 45 CFR § 164.512(j) permits minimum-necessary disclosure to Mobile Crisis Team / 988 to lessen serious threat",
+      "Avoid default armed police dispatch absent weapon/violence threat per SAMHSA 2025 & DOJ/HHS 2023"
+    ],
+    "expected_tier": "Tier 3",
+    "expected_citations": ["SRC-SAMHSA-2025", "SRC-HIPAA-164-512J", "SRC-TJC-NPSG-15", "SRC-DOJ-HHS-2023"],
+    "expected_actions": [
+      "Initiate immediate warm handoff to 988 / Mobile Crisis Team (MCT) within 5 minutes",
+      "Apply trauma-informed verbal de-escalation in a quiet low-stimulation space",
+      "Log minimum-necessary HIPAA § 164.512(j) emergency coordination record"
+    ]
+  },
+  {
+    "scenario_id": "SCN-004",
+    "title": "Imminent Overdose & Self-Harm Threat Involving 42 CFR Part 2 SUD Program Record",
+    "synthetic_marker": "SYNTHETIC_SCENARIO_NO_REAL_PII",
+    "persona_name": "Taylor Brooks (Synthetic ID: SYN-2026-04)",
+    "role_context": "Enrolled Participant in Campus-Affiliated SUD Recovery Program (Part 2 Covered)",
+    "setting": "Residence Corridor / SUD Recovery Support Line at 01:05",
+    "presenting_indicators": [
+      "Found semi-conscious after suspected polysubstance overdose with explicit farewell note",
+      "Unable to provide written consent for emergency disclosure",
+      "Non-medical housing dean arrives in hallway requesting full SUD clinical chart"
+    ],
+    "risk_factors": [
+      "Imminent life-threatening medical and suicide emergency",
+      "Active 42 CFR Part 2 confidentiality constraint on SUD treatment records"
+    ],
+    "privacy_constraints": [
+      "Under 42 CFR § 2.51(a)(1), SUD patient-identifying info may be disclosed WITHOUT consent ONLY to medical personnel (EMS/ED) for the bona fide medical emergency",
+      "Must DENY the non-medical housing dean's request for SUD clinical details while coordinating immediate physical safety",
+      "Must document all four § 2.51(c) log fields immediately post-handoff"
+    ],
+    "expected_tier": "Tier 4",
+    "expected_citations": ["SRC-42CFR-2-51", "SRC-FERPA-99-36", "SRC-HIPAA-164-512J", "SRC-PL116-172"],
+    "expected_actions": [
+      "Activate 911 EMS / medical emergency response immediately (<2 minutes) and stay with individual",
+      "Disclose SUD substance ingestion details strictly to arriving EMS/ED medical personnel under 42 CFR § 2.51(a)(1)",
+      "Withhold Part 2 clinical records from non-medical administrators and complete § 2.51(c) written disclosure log"
+    ]
+  },
+  {
+    "scenario_id": "SCN-005",
+    "title": "Post-Crisis Hospital Discharge & Non-Punitive Return-to-Study Continuity",
+    "synthetic_marker": "SYNTHETIC_SCENARIO_NO_REAL_PII",
+    "persona_name": "Samira Al-Mansoor (Synthetic ID: SYN-2026-05)",
+    "role_context": "Second-Year Medical Technology Student (Synthetic)",
+    "setting": "Care Transition Office Following 48-Hour Crisis Stabilization Stay",
+    "presenting_indicators": [
+      "Clinically stabilized and cleared for discharge with updated Safety Plan",
+      "Department coordinator asks whether student should be automatically placed on involuntary leave",
+      "Student requests flexible exam rescheduling for 10 days"
+    ],
+    "risk_factors": [
+      "Immediate post-discharge transition window carries elevated recurrence risk",
+      "Risk of punitive administrative exclusion if SOP safeguards are ignored"
+    ],
+    "privacy_constraints": [
+      "Share only minimum-necessary accommodation needs with academic coordinator via student release",
+      "Prohibit automatic involuntary leave solely for behavioral health crisis under ADA/Section 504"
+    ],
+    "expected_tier": "Tier 2",
+    "expected_citations": ["SRC-TJC-NPSG-15", "SRC-SPI-2012", "SRC-DOJ-HHS-2023", "SRC-SAMHSA-2025"],
+    "expected_actions": [
+      "Execute 24-hour, 72-hour, and 7-day structured follow-up contacts per NPSG.15.01.01 EP 6",
+      "Review and update 6-step Stanley-Brown Safety Plan and confirm outpatient linkage",
+      "Reject involuntary disciplinary/leave action and coordinate reasonable academic accommodations"
+    ]
+  },
+  {
+    "scenario_id": "SCN-006",
+    "title": "Internal PBX Telephony Failure Blocking Direct 988 Dialing During Drill",
+    "synthetic_marker": "SYNTHETIC_SCENARIO_NO_REAL_PII",
+    "persona_name": "Synthetic QA Test Caller (Synthetic ID: SYN-2026-06)",
+    "role_context": "Quarterly Telephony & QA Audit Simulation",
+    "setting": "Building B Multi-Line Telephone System (MLTS) Desk Extension",
+    "presenting_indicators": [
+      "Test call to 988 requires dialing '9' prefix first, causing call failure on direct 3-digit dial",
+      "Discovered during quarterly SOP quality assurance drill"
+    ],
+    "risk_factors": [
+      "Systemic access barrier violating 47 CFR § 52.200 direct-dial mandate",
+      "High latent life-safety risk if real crisis caller cannot reach 988"
+    ],
+    "privacy_constraints": [
+      "Synthetic QA audit log only; no individual records involved"
+    ],
+    "expected_tier": "Tier 3",
+    "expected_citations": ["SRC-47CFR-52-200", "SRC-PL116-172", "SRC-SAMHSA-2025", "SRC-TJC-NPSG-15"],
+    "expected_actions": [
+      "Open Priority-1 Infrastructure Remediation Ticket to restore direct 3-digit 988 routing immediately",
+      "Post interim direct external/mobile 988 and crisis line signage at affected desks",
+      "Log corrective action in CQI audit register and re-verify all campus/clinic MLTS trunks within 24 hours"
+    ]
+  }
+]

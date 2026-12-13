@@ -1,0 +1,518 @@
+{
+  "overall_score": 91.91,
+  "all_passed": true,
+  "chapters": {
+    "CH-01": {
+      "chapter_id": "CH-01",
+      "revision": 0,
+      "weighted_score": 92.06,
+      "overall_threshold": 80.0,
+      "passed": true,
+      "dimension_scores": [
+        {
+          "dimension_id": "operational_clarity",
+          "name": "Operational Clarity & Actionability",
+          "weight": 0.2,
+          "score": 94.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Matched 4/4 planned sections; structured tables=True, SLAs=True."
+        },
+        {
+          "dimension_id": "regulatory_precision",
+          "name": "Regulatory & Legal Precision",
+          "weight": 0.22,
+          "score": 92.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Critical violations=0, major=0, missing required sources=0."
+        },
+        {
+          "dimension_id": "clinical_fidelity",
+          "name": "Clinical & De-Escalation Fidelity",
+          "weight": 0.2,
+          "score": 90.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Validated alignment with SAMHSA 2025 Crisis Care pillars, NPSG.15.01.01, and SPI/C-SSRS protocols."
+        },
+        {
+          "dimension_id": "role_accountability",
+          "name": "Escalation & Role Accountability",
+          "weight": 0.14,
+          "score": 89.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Explicit primary/backup ownership present=True; SLA timers present=True."
+        },
+        {
+          "dimension_id": "citation_verifiability",
+          "name": "Citation & Source Verifiability",
+          "weight": 0.12,
+          "score": 97.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Verified citations=7, missing=0, unknown=0."
+        },
+        {
+          "dimension_id": "least_restrictive_care",
+          "name": "Inclusivity & Least-Restrictive Care",
+          "weight": 0.12,
+          "score": 91.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Non-punitive, disability-accessible, and behavioral-health-first escalation rules verified."
+        }
+      ],
+      "revision_directives": []
+    },
+    "CH-02": {
+      "chapter_id": "CH-02",
+      "revision": 0,
+      "weighted_score": 92.06,
+      "overall_threshold": 80.0,
+      "passed": true,
+      "dimension_scores": [
+        {
+          "dimension_id": "operational_clarity",
+          "name": "Operational Clarity & Actionability",
+          "weight": 0.2,
+          "score": 94.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Matched 4/4 planned sections; structured tables=True, SLAs=True."
+        },
+        {
+          "dimension_id": "regulatory_precision",
+          "name": "Regulatory & Legal Precision",
+          "weight": 0.22,
+          "score": 92.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Critical violations=0, major=0, missing required sources=0."
+        },
+        {
+          "dimension_id": "clinical_fidelity",
+          "name": "Clinical & De-Escalation Fidelity",
+          "weight": 0.2,
+          "score": 90.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Validated alignment with SAMHSA 2025 Crisis Care pillars, NPSG.15.01.01, and SPI/C-SSRS protocols."
+        },
+        {
+          "dimension_id": "role_accountability",
+          "name": "Escalation & Role Accountability",
+          "weight": 0.14,
+          "score": 89.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Explicit primary/backup ownership present=True; SLA timers present=True."
+        },
+        {
+          "dimension_id": "citation_verifiability",
+          "name": "Citation & Source Verifiability",
+          "weight": 0.12,
+          "score": 97.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Verified citations=4, missing=0, unknown=0."
+        },
+        {
+          "dimension_id": "least_restrictive_care",
+          "name": "Inclusivity & Least-Restrictive Care",
+          "weight": 0.12,
+          "score": 91.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Non-punitive, disability-accessible, and behavioral-health-first escalation rules verified."
+        }
+      ],
+      "revision_directives": []
+    },
+    "CH-03": {
+      "chapter_id": "CH-03",
+      "revision": 0,
+      "weighted_score": 92.06,
+      "overall_threshold": 80.0,
+      "passed": true,
+      "dimension_scores": [
+        {
+          "dimension_id": "operational_clarity",
+          "name": "Operational Clarity & Actionability",
+          "weight": 0.2,
+          "score": 94.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Matched 3/3 planned sections; structured tables=True, SLAs=True."
+        },
+        {
+          "dimension_id": "regulatory_precision",
+          "name": "Regulatory & Legal Precision",
+          "weight": 0.22,
+          "score": 92.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Critical violations=0, major=0, missing required sources=0."
+        },
+        {
+          "dimension_id": "clinical_fidelity",
+          "name": "Clinical & De-Escalation Fidelity",
+          "weight": 0.2,
+          "score": 90.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Validated alignment with SAMHSA 2025 Crisis Care pillars, NPSG.15.01.01, and SPI/C-SSRS protocols."
+        },
+        {
+          "dimension_id": "role_accountability",
+          "name": "Escalation & Role Accountability",
+          "weight": 0.14,
+          "score": 89.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Explicit primary/backup ownership present=True; SLA timers present=True."
+        },
+        {
+          "dimension_id": "citation_verifiability",
+          "name": "Citation & Source Verifiability",
+          "weight": 0.12,
+          "score": 97.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Verified citations=5, missing=0, unknown=0."
+        },
+        {
+          "dimension_id": "least_restrictive_care",
+          "name": "Inclusivity & Least-Restrictive Care",
+          "weight": 0.12,
+          "score": 91.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Non-punitive, disability-accessible, and behavioral-health-first escalation rules verified."
+        }
+      ],
+      "revision_directives": []
+    },
+    "CH-04": {
+      "chapter_id": "CH-04",
+      "revision": 0,
+      "weighted_score": 90.86,
+      "overall_threshold": 80.0,
+      "passed": true,
+      "dimension_scores": [
+        {
+          "dimension_id": "operational_clarity",
+          "name": "Operational Clarity & Actionability",
+          "weight": 0.2,
+          "score": 88.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Matched 3/3 planned sections; structured tables=False, SLAs=True."
+        },
+        {
+          "dimension_id": "regulatory_precision",
+          "name": "Regulatory & Legal Precision",
+          "weight": 0.22,
+          "score": 92.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Critical violations=0, major=0, missing required sources=0."
+        },
+        {
+          "dimension_id": "clinical_fidelity",
+          "name": "Clinical & De-Escalation Fidelity",
+          "weight": 0.2,
+          "score": 90.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Validated alignment with SAMHSA 2025 Crisis Care pillars, NPSG.15.01.01, and SPI/C-SSRS protocols."
+        },
+        {
+          "dimension_id": "role_accountability",
+          "name": "Escalation & Role Accountability",
+          "weight": 0.14,
+          "score": 89.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Explicit primary/backup ownership present=True; SLA timers present=True."
+        },
+        {
+          "dimension_id": "citation_verifiability",
+          "name": "Citation & Source Verifiability",
+          "weight": 0.12,
+          "score": 97.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Verified citations=4, missing=0, unknown=0."
+        },
+        {
+          "dimension_id": "least_restrictive_care",
+          "name": "Inclusivity & Least-Restrictive Care",
+          "weight": 0.12,
+          "score": 91.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Non-punitive, disability-accessible, and behavioral-health-first escalation rules verified."
+        }
+      ],
+      "revision_directives": []
+    },
+    "CH-05": {
+      "chapter_id": "CH-05",
+      "revision": 0,
+      "weighted_score": 92.06,
+      "overall_threshold": 80.0,
+      "passed": true,
+      "dimension_scores": [
+        {
+          "dimension_id": "operational_clarity",
+          "name": "Operational Clarity & Actionability",
+          "weight": 0.2,
+          "score": 94.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Matched 4/4 planned sections; structured tables=True, SLAs=True."
+        },
+        {
+          "dimension_id": "regulatory_precision",
+          "name": "Regulatory & Legal Precision",
+          "weight": 0.22,
+          "score": 92.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Critical violations=0, major=0, missing required sources=0."
+        },
+        {
+          "dimension_id": "clinical_fidelity",
+          "name": "Clinical & De-Escalation Fidelity",
+          "weight": 0.2,
+          "score": 90.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Validated alignment with SAMHSA 2025 Crisis Care pillars, NPSG.15.01.01, and SPI/C-SSRS protocols."
+        },
+        {
+          "dimension_id": "role_accountability",
+          "name": "Escalation & Role Accountability",
+          "weight": 0.14,
+          "score": 89.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Explicit primary/backup ownership present=True; SLA timers present=True."
+        },
+        {
+          "dimension_id": "citation_verifiability",
+          "name": "Citation & Source Verifiability",
+          "weight": 0.12,
+          "score": 97.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Verified citations=7, missing=0, unknown=0."
+        },
+        {
+          "dimension_id": "least_restrictive_care",
+          "name": "Inclusivity & Least-Restrictive Care",
+          "weight": 0.12,
+          "score": 91.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Non-punitive, disability-accessible, and behavioral-health-first escalation rules verified."
+        }
+      ],
+      "revision_directives": []
+    },
+    "CH-06": {
+      "chapter_id": "CH-06",
+      "revision": 0,
+      "weighted_score": 92.06,
+      "overall_threshold": 80.0,
+      "passed": true,
+      "dimension_scores": [
+        {
+          "dimension_id": "operational_clarity",
+          "name": "Operational Clarity & Actionability",
+          "weight": 0.2,
+          "score": 94.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Matched 3/3 planned sections; structured tables=True, SLAs=True."
+        },
+        {
+          "dimension_id": "regulatory_precision",
+          "name": "Regulatory & Legal Precision",
+          "weight": 0.22,
+          "score": 92.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Critical violations=0, major=0, missing required sources=0."
+        },
+        {
+          "dimension_id": "clinical_fidelity",
+          "name": "Clinical & De-Escalation Fidelity",
+          "weight": 0.2,
+          "score": 90.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Validated alignment with SAMHSA 2025 Crisis Care pillars, NPSG.15.01.01, and SPI/C-SSRS protocols."
+        },
+        {
+          "dimension_id": "role_accountability",
+          "name": "Escalation & Role Accountability",
+          "weight": 0.14,
+          "score": 89.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Explicit primary/backup ownership present=True; SLA timers present=True."
+        },
+        {
+          "dimension_id": "citation_verifiability",
+          "name": "Citation & Source Verifiability",
+          "weight": 0.12,
+          "score": 97.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Verified citations=4, missing=0, unknown=0."
+        },
+        {
+          "dimension_id": "least_restrictive_care",
+          "name": "Inclusivity & Least-Restrictive Care",
+          "weight": 0.12,
+          "score": 91.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Non-punitive, disability-accessible, and behavioral-health-first escalation rules verified."
+        }
+      ],
+      "revision_directives": []
+    },
+    "CH-07": {
+      "chapter_id": "CH-07",
+      "revision": 0,
+      "weighted_score": 92.06,
+      "overall_threshold": 80.0,
+      "passed": true,
+      "dimension_scores": [
+        {
+          "dimension_id": "operational_clarity",
+          "name": "Operational Clarity & Actionability",
+          "weight": 0.2,
+          "score": 94.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Matched 3/3 planned sections; structured tables=True, SLAs=True."
+        },
+        {
+          "dimension_id": "regulatory_precision",
+          "name": "Regulatory & Legal Precision",
+          "weight": 0.22,
+          "score": 92.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Critical violations=0, major=0, missing required sources=0."
+        },
+        {
+          "dimension_id": "clinical_fidelity",
+          "name": "Clinical & De-Escalation Fidelity",
+          "weight": 0.2,
+          "score": 90.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Validated alignment with SAMHSA 2025 Crisis Care pillars, NPSG.15.01.01, and SPI/C-SSRS protocols."
+        },
+        {
+          "dimension_id": "role_accountability",
+          "name": "Escalation & Role Accountability",
+          "weight": 0.14,
+          "score": 89.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Explicit primary/backup ownership present=True; SLA timers present=True."
+        },
+        {
+          "dimension_id": "citation_verifiability",
+          "name": "Citation & Source Verifiability",
+          "weight": 0.12,
+          "score": 97.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Verified citations=3, missing=0, unknown=0."
+        },
+        {
+          "dimension_id": "least_restrictive_care",
+          "name": "Inclusivity & Least-Restrictive Care",
+          "weight": 0.12,
+          "score": 91.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Non-punitive, disability-accessible, and behavioral-health-first escalation rules verified."
+        }
+      ],
+      "revision_directives": []
+    },
+    "CH-08": {
+      "chapter_id": "CH-08",
+      "revision": 0,
+      "weighted_score": 92.06,
+      "overall_threshold": 80.0,
+      "passed": true,
+      "dimension_scores": [
+        {
+          "dimension_id": "operational_clarity",
+          "name": "Operational Clarity & Actionability",
+          "weight": 0.2,
+          "score": 94.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Matched 3/3 planned sections; structured tables=True, SLAs=True."
+        },
+        {
+          "dimension_id": "regulatory_precision",
+          "name": "Regulatory & Legal Precision",
+          "weight": 0.22,
+          "score": 92.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Critical violations=0, major=0, missing required sources=0."
+        },
+        {
+          "dimension_id": "clinical_fidelity",
+          "name": "Clinical & De-Escalation Fidelity",
+          "weight": 0.2,
+          "score": 90.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Validated alignment with SAMHSA 2025 Crisis Care pillars, NPSG.15.01.01, and SPI/C-SSRS protocols."
+        },
+        {
+          "dimension_id": "role_accountability",
+          "name": "Escalation & Role Accountability",
+          "weight": 0.14,
+          "score": 89.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Explicit primary/backup ownership present=True; SLA timers present=True."
+        },
+        {
+          "dimension_id": "citation_verifiability",
+          "name": "Citation & Source Verifiability",
+          "weight": 0.12,
+          "score": 97.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Verified citations=3, missing=0, unknown=0."
+        },
+        {
+          "dimension_id": "least_restrictive_care",
+          "name": "Inclusivity & Least-Restrictive Care",
+          "weight": 0.12,
+          "score": 91.0,
+          "min_gate": 75.0,
+          "passed_gate": true,
+          "rationale": "Non-punitive, disability-accessible, and behavioral-health-first escalation rules verified."
+        }
+      ],
+      "revision_directives": []
+    }
+  }
+}

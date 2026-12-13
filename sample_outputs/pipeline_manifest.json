@@ -1,0 +1,308 @@
+{
+  "generated_utc": "2026-12-13T00:00:00Z",
+  "provider": "mock",
+  "model": "mock-deterministic-v1",
+  "deterministic": true,
+  "overall_score": 91.91,
+  "all_passed": true,
+  "chapter_count": 8,
+  "total_agent_calls": 32,
+  "plans": {
+    "CH-01": {
+      "chapter_id": "CH-01",
+      "title": "Scope, Governance, Statutory Authority & Privacy Boundaries",
+      "regulatory_anchors": [
+        "SRC-SAMHSA-2025",
+        "SRC-PL116-172",
+        "SRC-47CFR-52-200",
+        "SRC-FERPA-99-36",
+        "SRC-HIPAA-164-512J",
+        "SRC-42CFR-2-51",
+        "SRC-DOJ-HHS-2023"
+      ],
+      "section_outline": [
+        "Purpose & Operational Scope",
+        "Authoritative Legal & Privacy Matrix",
+        "Non-Discrimination & Behavioral-Health-First Mandate",
+        "Prohibited Practices & Boundary Rules"
+      ],
+      "mandatory_controls": [
+        "Blanket disclosure of mental health or SUD records without case-by-case emergency determination is strictly prohibited.",
+        "Internal telephony/VoIP systems must route 988 directly with zero prefix barriers.",
+        "All emergency scenarios must prioritize behavioral-health-led response over punitive disciplinary or default police dispatch."
+      ],
+      "handoff_interfaces": [
+        "Crisis Response Director",
+        "Privacy & Legal Officer",
+        "Campus/Clinical Leadership"
+      ],
+      "risk_focus": "Enforce verifiable citations, explicit SLAs, and zero prohibited practices in CH-01."
+    },
+    "CH-02": {
+      "chapter_id": "CH-02",
+      "title": "Early Recognition, Intake & Validated Triage Screening",
+      "regulatory_anchors": [
+        "SRC-SAMHSA-2025",
+        "SRC-TJC-NPSG-15",
+        "SRC-CSSRS-2011",
+        "SRC-DOJ-HHS-2023"
+      ],
+      "section_outline": [
+        "24/7 Intake Channels & Accessibility",
+        "Validated Screening Protocol (C-SSRS Alignment)",
+        "Immediate Red-Flag Triage Checklist",
+        "Intake Documentation & Consent Workflow"
+      ],
+      "mandatory_controls": [
+        "Every individual expressing distress or behavioral health concerns receives validated screening.",
+        "Effective communication accommodations (interpreters, AAC, text-based intake) must be offered immediately."
+      ],
+      "handoff_interfaces": [
+        "First-Contact Intake Specialist",
+        "Peer Navigator",
+        "Triage Clinician"
+      ],
+      "risk_focus": "Enforce verifiable citations, explicit SLAs, and zero prohibited practices in CH-02."
+    },
+    "CH-03": {
+      "chapter_id": "CH-03",
+      "title": "Tiered Crisis Severity Classification & Escalation Matrix",
+      "regulatory_anchors": [
+        "SRC-SAMHSA-2025",
+        "SRC-PL116-172",
+        "SRC-FERPA-99-36",
+        "SRC-TJC-NPSG-15",
+        "SRC-CSSRS-2011"
+      ],
+      "section_outline": [
+        "Four-Tier Severity Classification Table",
+        "Escalation SLAs & Role Accountability Matrix",
+        "Mandatory Re-Tiering Triggers"
+      ],
+      "mandatory_controls": [
+        "Tier 4 (Imminent) triggers immediate <2 minute warm handoff and life-safety activation.",
+        "Every tier defines both a primary owner and a backup owner with explicit escalation timers."
+      ],
+      "handoff_interfaces": [
+        "Triage Clinician",
+        "Shift Supervisor",
+        "Mobile Crisis Coordinator"
+      ],
+      "risk_focus": "Enforce verifiable citations, explicit SLAs, and zero prohibited practices in CH-03."
+    },
+    "CH-04": {
+      "chapter_id": "CH-04",
+      "title": "De-Escalation, Collaborative Safety Planning & Least-Restrictive Care",
+      "regulatory_anchors": [
+        "SRC-SAMHSA-2025",
+        "SRC-TJC-NPSG-15",
+        "SRC-SPI-2012",
+        "SRC-DOJ-HHS-2023"
+      ],
+      "section_outline": [
+        "Trauma-Informed De-Escalation Protocol",
+        "6-Step Collaborative Safety Plan (Stanley-Brown SPI)",
+        "Lethal Means Counseling & Least-Restrictive Standard"
+      ],
+      "mandatory_controls": [
+        "Coercive 'no-suicide contracts' are banned; staff must author a collaborative 6-step Safety Plan.",
+        "Law enforcement co-response is restricted to verified physical weapon/imminent violence threats."
+      ],
+      "handoff_interfaces": [
+        "Crisis Clinician",
+        "Mobile Crisis Team Lead",
+        "Peer Support Specialist"
+      ],
+      "risk_focus": "Enforce verifiable citations, explicit SLAs, and zero prohibited practices in CH-04."
+    },
+    "CH-05": {
+      "chapter_id": "CH-05",
+      "title": "Emergency Disclosures, Warm Handoffs & 988 / Mobile Crisis / EMS Coordination",
+      "regulatory_anchors": [
+        "SRC-SAMHSA-2025",
+        "SRC-PL116-172",
+        "SRC-47CFR-52-200",
+        "SRC-FERPA-99-36",
+        "SRC-HIPAA-164-512J",
+        "SRC-42CFR-2-51",
+        "SRC-DOJ-HHS-2023"
+      ],
+      "section_outline": [
+        "Statutory Emergency Disclosure Decision Gate",
+        "988 Lifeline & Mobile Crisis Team Warm Handoff Protocol",
+        "42 CFR Part 2 SUD Medical Emergency Rule",
+        "Emergency Contact & EMS Coordination Checklist"
+      ],
+      "mandatory_controls": [
+        "Part 2 SUD records may only be disclosed to medical personnel for a bona fide medical emergency, never to general non-medical administrators.",
+        "Warm handoffs require staying on the line/in-person until the receiving team confirms custody of care."
+      ],
+      "handoff_interfaces": [
+        "On-Call Clinical Supervisor",
+        "Privacy Officer",
+        "Dispatch Liaison"
+      ],
+      "risk_focus": "Enforce verifiable citations, explicit SLAs, and zero prohibited practices in CH-05."
+    },
+    "CH-06": {
+      "chapter_id": "CH-06",
+      "title": "Stabilization, Safe Transitions, Discharge & Follow-Up Continuity",
+      "regulatory_anchors": [
+        "SRC-SAMHSA-2025",
+        "SRC-TJC-NPSG-15",
+        "SRC-SPI-2012",
+        "SRC-DOJ-HHS-2023"
+      ],
+      "section_outline": [
+        "Warm Discharge & Crisis Stabilization Handoff",
+        "24-Hour, 72-Hour & 7-Day Continuity Cadence",
+        "Non-Punitive Re-Entry & Reasonable Accommodations"
+      ],
+      "mandatory_controls": [
+        "Zero punitive suspension or mandatory withdrawal solely due to a mental health crisis.",
+        "First follow-up contact must occur within 24 hours of crisis resolution or facility discharge."
+      ],
+      "handoff_interfaces": [
+        "Care Transition Coordinator",
+        "Case Manager",
+        "Academic/HR Accommodation Liaison"
+      ],
+      "risk_focus": "Enforce verifiable citations, explicit SLAs, and zero prohibited practices in CH-06."
+    },
+    "CH-07": {
+      "chapter_id": "CH-07",
+      "title": "Responder Safety, Postvention, Documentation & Audit Trail",
+      "regulatory_anchors": [
+        "SRC-FERPA-99-36",
+        "SRC-HIPAA-164-512J",
+        "SRC-42CFR-2-51"
+      ],
+      "section_outline": [
+        "Mandatory Emergency Disclosure Audit Log Schema",
+        "Incident Record Retention & Synthetic Training Data Policy",
+        "Responder Safety & Postvention Support Protocol"
+      ],
+      "mandatory_controls": [
+        "Every Part 2 medical emergency disclosure logs recipient clinician/institution, discloser, timestamp, and emergency nature.",
+        "Training simulations and AI pipelines must strictly use synthetic personas and zero real PII/PHI."
+      ],
+      "handoff_interfaces": [
+        "Documentation & Audit Lead",
+        "Shift Supervisor",
+        "Peer Debrief Coordinator"
+      ],
+      "risk_focus": "Enforce verifiable citations, explicit SLAs, and zero prohibited practices in CH-07."
+    },
+    "CH-08": {
+      "chapter_id": "CH-08",
+      "title": "Continuous Quality Improvement, Tabletop Drills & SOP Governance",
+      "regulatory_anchors": [
+        "SRC-SAMHSA-2025",
+        "SRC-47CFR-52-200",
+        "SRC-TJC-NPSG-15"
+      ],
+      "section_outline": [
+        "Quality Assurance Metrics & Thresholds",
+        "Quarterly Synthetic Scenario Drill Protocol",
+        "Telephony Verification & Annual Policy Review Cycle"
+      ],
+      "mandatory_controls": [
+        "988 direct dialing from campus/enterprise phones must be test-verified quarterly.",
+        "All SOP revisions must pass the 6-dimension quality rubric (>=80/100) before publication."
+      ],
+      "handoff_interfaces": [
+        "Quality Improvement Lead",
+        "Crisis Response Director",
+        "Training Officer"
+      ],
+      "risk_focus": "Enforce verifiable citations, explicit SLAs, and zero prohibited practices in CH-08."
+    }
+  },
+  "chapters": {
+    "CH-01": {
+      "revision": 0,
+      "word_count": 467,
+      "cited_source_ids": [
+        "SRC-SAMHSA-2025",
+        "SRC-DOJ-HHS-2023",
+        "SRC-PL116-172",
+        "SRC-47CFR-52-200",
+        "SRC-FERPA-99-36",
+        "SRC-HIPAA-164-512J",
+        "SRC-42CFR-2-51"
+      ]
+    },
+    "CH-02": {
+      "revision": 0,
+      "word_count": 334,
+      "cited_source_ids": [
+        "SRC-SAMHSA-2025",
+        "SRC-DOJ-HHS-2023",
+        "SRC-TJC-NPSG-15",
+        "SRC-CSSRS-2011"
+      ]
+    },
+    "CH-03": {
+      "revision": 0,
+      "word_count": 372,
+      "cited_source_ids": [
+        "SRC-CSSRS-2011",
+        "SRC-TJC-NPSG-15",
+        "SRC-SAMHSA-2025",
+        "SRC-FERPA-99-36",
+        "SRC-PL116-172"
+      ]
+    },
+    "CH-04": {
+      "revision": 0,
+      "word_count": 307,
+      "cited_source_ids": [
+        "SRC-SAMHSA-2025",
+        "SRC-DOJ-HHS-2023",
+        "SRC-SPI-2012",
+        "SRC-TJC-NPSG-15"
+      ]
+    },
+    "CH-05": {
+      "revision": 0,
+      "word_count": 338,
+      "cited_source_ids": [
+        "SRC-FERPA-99-36",
+        "SRC-HIPAA-164-512J",
+        "SRC-42CFR-2-51",
+        "SRC-PL116-172",
+        "SRC-47CFR-52-200",
+        "SRC-SAMHSA-2025",
+        "SRC-DOJ-HHS-2023"
+      ]
+    },
+    "CH-06": {
+      "revision": 0,
+      "word_count": 225,
+      "cited_source_ids": [
+        "SRC-SAMHSA-2025",
+        "SRC-TJC-NPSG-15",
+        "SRC-SPI-2012",
+        "SRC-DOJ-HHS-2023"
+      ]
+    },
+    "CH-07": {
+      "revision": 0,
+      "word_count": 297,
+      "cited_source_ids": [
+        "SRC-FERPA-99-36",
+        "SRC-HIPAA-164-512J",
+        "SRC-42CFR-2-51"
+      ]
+    },
+    "CH-08": {
+      "revision": 0,
+      "word_count": 263,
+      "cited_source_ids": [
+        "SRC-TJC-NPSG-15",
+        "SRC-SAMHSA-2025",
+        "SRC-47CFR-52-200"
+      ]
+    }
+  }
+}

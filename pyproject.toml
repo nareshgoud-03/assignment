@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mental-wellness-crisis-sop"
+version = "1.0.0"
+description = "Multi-agent Applied AI pipeline for authoring, verifying, scoring, and stress-testing Mental Wellness Crisis Response Standard Operating Procedures."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1.0",
+    "requests>=2.31.0",
+    "rich>=13.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+crisis-sop = "crisis_sop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,98 @@
+{
+  "CH-01": {
+    "chapter_id": "CH-01",
+    "revision": 0,
+    "passed": true,
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "missing_required_sources": [],
+    "unknown_citations": [],
+    "findings": [],
+    "summary": "All statutory, clinical, and citation checks passed for CH-01."
+  },
+  "CH-02": {
+    "chapter_id": "CH-02",
+    "revision": 0,
+    "passed": true,
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "missing_required_sources": [],
+    "unknown_citations": [],
+    "findings": [],
+    "summary": "All statutory, clinical, and citation checks passed for CH-02."
+  },
+  "CH-03": {
+    "chapter_id": "CH-03",
+    "revision": 0,
+    "passed": true,
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "missing_required_sources": [],
+    "unknown_citations": [],
+    "findings": [],
+    "summary": "All statutory, clinical, and citation checks passed for CH-03."
+  },
+  "CH-04": {
+    "chapter_id": "CH-04",
+    "revision": 0,
+    "passed": true,
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "missing_required_sources": [],
+    "unknown_citations": [],
+    "findings": [],
+    "summary": "All statutory, clinical, and citation checks passed for CH-04."
+  },
+  "CH-05": {
+    "chapter_id": "CH-05",
+    "revision": 0,
+    "passed": true,
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "missing_required_sources": [],
+    "unknown_citations": [],
+    "findings": [],
+    "summary": "All statutory, clinical, and citation checks passed for CH-05."
+  },
+  "CH-06": {
+    "chapter_id": "CH-06",
+    "revision": 0,
+    "passed": true,
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "missing_required_sources": [],
+    "unknown_citations": [],
+    "findings": [],
+    "summary": "All statutory, clinical, and citation checks passed for CH-06."
+  },
+  "CH-07": {
+    "chapter_id": "CH-07",
+    "revision": 0,
+    "passed": true,
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "missing_required_sources": [],
+    "unknown_citations": [],
+    "findings": [],
+    "summary": "All statutory, clinical, and citation checks passed for CH-07."
+  },
+  "CH-08": {
+    "chapter_id": "CH-08",
+    "revision": 0,
+    "passed": true,
+    "critical_count": 0,
+    "major_count": 0,
+    "minor_count": 0,
+    "missing_required_sources": [],
+    "unknown_citations": [],
+    "findings": [],
+    "summary": "All statutory, clinical, and citation checks passed for CH-08."
+  }
+}
